@@ -1,5 +1,8 @@
 # Supernova Shield — Open-Source MCP Security Firewall & Cost-Cap Proxy
 
+> **Part of the Supernova ecosystem:** Looking for the full self-hosted MCP gateway (HTTP server, SQLite hash-chained audit log, spend-cap proxy & Docker Compose)? Start with **[GhazwanAlemara/supernova](https://github.com/GhazwanAlemara/supernova)** (AGPL-3.0). This repo provides the lightweight zero-dependency stdio wrapper & CLI (Apache-2.0).
+
+
 [![Protected by Supernova Shield](https://supernova.cool/api/v1/discovery/shield-badge.svg)](https://supernova.cool/open)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
